@@ -1,0 +1,59 @@
+[
+    {
+        "server": {
+            "name": "S3Importer",
+            "istances": [
+                {
+                    "name": "istance_name",
+                    "class": "S3Importer",
+                    "devices": [
+                        {
+                            "name": "device_name_domain/S3Importer/indir",
+                            "properties": {
+                                "AutoStart": "true",
+                                "ConnectionNumber": 2,
+                                "DefaultMainKey": "warning",
+                                "DMDBDestinationTable": "destination",
+                                "DMDBHost": "localhost",
+                                "DMDBMainKeyTable": "mainKey",
+                                "DMDBMappingTable": "mapping",
+                                "DMDBPassword": "password",
+                                "DMDBPort": "port",
+                                "DMDBSchema": "schema",
+                                "DMDBUser": "user",
+                                "EventList": [
+                                    "IN_CLOSE_WRITE",
+                                    "IN_MOVED_TO"
+                                ],
+                                "logging_level": "DEBUG",
+                                "logging_target": "file::info.log",
+                                "MainKeyList": [
+                                    "Photon",
+                                    "Spacecraft",
+                                    "CompleteSource",
+                                    "CrossMatch",
+                                    "AstroElementary"
+                                ],
+                                "SleepTime": 1000,
+                                "WaitTime": 60,
+                                "WatchPath": "path/to/indir",
+                                "WorkerNumber": 16
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "class": {
+            "name": "S3Importer",
+            "properties": {
+                "Description": "S3Importer generic server class",
+                "doc_url": "http://www.esrf.eu/computing/cs/tango/tango_doc/ds_doc/",
+                "InheritedFrom": "TANGO_BASE_CLASS",
+                "ProjectTitle": "S3Importer device server"
+            }
+        }
+    }
+]

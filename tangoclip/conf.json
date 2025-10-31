@@ -1,0 +1,35 @@
+[
+    {
+        "server": {
+            "name": "server_name",
+            "istances": [
+                {
+                    "name": "istance_name",
+                    "class": "istance_class",
+                    "devices": [
+                        {
+                            "name": "device_name_domain/family/member",
+                            "properties": {
+                                "prop1": "value1",
+                                "prop2": "value2"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "class": {
+            "name": "class_name",
+            "properties": {
+                "prop1": "value1",
+                "prop2": "value2",
+                "Description": "description",
+                "doc_url": "http://www.esrf.eu/computing/cs/tango/tango_doc/ds_doc/",
+                "InheritedFrom": "TANGO_BASE_CLASS",
+                "ProjectTitle": "class_name device server"
+            }
+        }
+    }
+]
